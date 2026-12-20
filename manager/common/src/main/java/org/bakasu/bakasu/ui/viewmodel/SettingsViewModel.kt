@@ -99,7 +99,7 @@ data class SettingsUiState(
     val isKernelUmountEnabled: Boolean = false,
     val autoJailbreakEnabled: Boolean = false,
     val adbRootStatus: String = "",
-    val isAdbRootEnabled: Boolean = false,
+    val isAdbRootEnabled: Boolean = true,
     val shellSuAdbOnlyStatus: String = "",
     val isShellSuAdbOnlyEnabled: Boolean = false,
     val sulogStatus: String = "",
